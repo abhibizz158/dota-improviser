@@ -10,7 +10,7 @@
   <meta name="tdm-reservation" content="1">
   <meta name="tdm-policy" content="https://dotaimproviser.pages.dev/terms">
   <meta name="copyright" content="© 2026 abhibizz158. All rights reserved.">
-  <meta name="theme-color" content="#0a0a0b">
+  <meta name="theme-color" content="#121011">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dota Improviser">
   <meta property="og:locale" content="en_US">
@@ -25,10 +25,10 @@
   <link rel="icon" type="image/png" sizes="192x192" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <link rel="alternate" type="application/atom+xml" title="Dota Improviser releases" href="https://github.com/abhibizz158/dota-improviser/releases.atom">
-  <link rel="preload" href="fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=72658f2fbd">
-  <script type="module" src="site.js?v=72658f2fbd"></script>
+  <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css?v=9e11fa095d">
+  <script type="module" src="site.js?v=9e11fa095d"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this Dota 2 overlay free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No ads and no paid version."}},{"@type":"Question","name":"Does the overlay work on Mac?","acceptedAnswer":{"@type":"Answer","text":"Yes, on Apple chip Macs with macOS 13 or later, and on Windows 10 or 11."}},{"@type":"Question","name":"Does it show enemy information?","acceptedAnswer":{"@type":"Answer","text":"No. It never shows enemy positions or anything the game hides."}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dotaimproviser.pages.dev/"},{"@type":"ListItem","position":2,"name":"Free Dota 2 Overlay for Windows and Mac","item":"https://dotaimproviser.pages.dev/dota-2-overlay"}]}</script>
 </head>
@@ -38,12 +38,17 @@
   <a class="brand" href="index.html"><img src="icon.png" alt="" width="32" height="32"><span>Dota Improviser</span></a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Pages"><a href="index.html">Home</a><a href="install.html">Install</a><a href="safety.html">Safety</a><a href="updates.html">Updates</a><a href="support.html">Support</a></nav>
-  <a class="btn play small" href="index.html#download">Play it free</a>
+  <a class="btn play small" href="index.html#download">Download</a>
 </header>
 <main id="main">
-<section class="page-head"><img class="brandico dota" src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/global/dota2_logo_symbol.png" alt="" width="46" height="46" loading="lazy"><p class="eyebrow">Free Dota 2 tool</p><h1>Free Dota&nbsp;2 overlay</h1><p class="lead">Your stats, item suggestions and timers in a small panel on top of the game.</p></section>
+<section class="page-head"><h1>Free Dota&nbsp;2 overlay</h1><p class="lead">Your stats, item suggestions and timers in a small panel on top of the game.</p></section>
 <section class="feature reveal">
-  <figure class="window fit-tall"><button class="zoom" type="button"><img src="images/overlay-support.jpg" alt="Dota 2 overlay showing a support player’s stats, respawn advice and ward map" width="880" height="1800"></button></figure>
+  <figure class="window full"><button class="zoom" type="button" aria-label="Larger picture of the overlay in a match"><img src="images/ingame-full.jpg" srcset="images/web/ingame-full-800.webp 800w, images/web/ingame-full-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 1160px" alt="Dota 2 match with the overlay: stats card, cooldowns under the hero portraits, alerts and a Roshan timer box above the shop" width="1600" height="1040" fetchpriority="high"></button></figure>
+  <div class="tiles three">
+    <figure class="shot"><button class="zoom" type="button" aria-label="Larger picture of the respawn card"><img src="images/ingame-support.jpg" alt="Support overlay in a Dota 2 match with a respawn countdown" width="800" height="1000" loading="lazy"></button><figcaption><b>After a death</b><span>What hit you and what to do next.</span></figcaption></figure>
+    <figure class="shot"><button class="zoom" type="button" aria-label="Larger picture of chat translation"><img src="images/ingame-chat.jpg" alt="Chat translation panel over a Dota 2 match" width="800" height="1000" loading="lazy"></button><figcaption><b>Chat translation</b><span>You paste your reply yourself.</span></figcaption></figure>
+    <figure class="shot"><button class="zoom" type="button" aria-label="Larger picture of the end of match card"><img src="images/ingame-end.jpg" alt="End of match card with stats and achievements" width="800" height="1000" loading="lazy"></button><figcaption><b>Match end</b><span>Result and achievements, then the full report.</span></figcaption></figure>
+  </div>
   <ul class="points"><li>Item timings</li><li>Roshan and Aegis timers</li><li>Support view</li></ul>
   <div class="try-links">
     <a class="btn play" data-download="windows" href="https://github.com/abhibizz158/dota-improviser/releases/download/3.7.0/Dota-Improviser-3.7.0-windows-x64-setup.exe"><span><b>Download for Windows</b></span></a>
@@ -71,7 +76,7 @@
 <section class="reveal">
   <h2>More Dota 2 tools</h2>
   <div class="try-links"><a class="btn ghost" href="dota-2-draft-helper.html"><span><b>Draft helper</b></span></a><a class="btn ghost" href="dota-2-match-review.html"><span><b>Match review</b></span></a><a class="btn ghost" href="dota-2-ward-guide.html"><span><b>Ward guide</b></span></a></div>
-  <p class="fine">Fan-made. Not affiliated with Valve. Screens use made-up sample games.</p>
+  <p class="fine">Fan-made. Not affiliated with Valve. In-game pictures show the overlay on a real match screen with example numbers.</p>
 </section>
 
 </main>

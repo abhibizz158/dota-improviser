@@ -27,6 +27,14 @@
 
 Built for fun by a Dota player, for Dota players. **Free and not monetized** — no ads, no premium tier, no paywalls, no data selling. Not affiliated with or endorsed by Valve. If you like it, the best thing you can do is just enjoy it and tell a friend.
 
+## In a match
+
+<p align="center"><img src="docs/images/ingame-full.jpg" alt="Dota 2 match with the overlay: stats card, cooldowns under the hero portraits, alerts and a Roshan timer box above the shop" width="900" /><br><sub>The app's overlay drawn on a real match screen, with example numbers. Another player's name is blurred. Roshan, Aegis and buyback timers are in beta.</sub></p>
+
+| After a death | Chat translation | Match end |
+| :---: | :---: | :---: |
+| ![Respawn card over a match](docs/images/ingame-support.jpg) | ![Chat translation over a match](docs/images/ingame-chat.jpg) | ![End of match card over a match](docs/images/ingame-end.jpg) |
+
 ## Screenshots
 
 <p align="center"><img src="docs/images/home.jpg" alt="Home: your signature hero with games, win rate, KDA and benchmark percentiles" width="900" /><br><sub>Home: your most-played hero, how you compare with everyone else on it, and what to work on next</sub></p>
@@ -68,7 +76,7 @@ Built for fun by a Dota player, for Dota players. **Free and not monetized** —
 
 <p align="center"><img src="docs/images/support-overlay.jpg" alt="Support view: kill participation, wards used and held, save and sustain casts" width="720" /><br><sub>Support view: graded on wards, saves and kill participation instead of last hits</sub></p>
 
-<sub>Screenshots use the browser preview's made-up sample games, not a real player's data.</sub>
+<sub>The screenshots in this section use the browser preview's made-up sample games, not a real player's data.</sub>
 
 ## What it does
 

@@ -1,4 +1,4 @@
-import { TYPES, composeMail, countDownloads, detectSystem, parseNotes, pickAssets } from './updates.js?v=72658f2fbd'
+import { TYPES, composeMail, countDownloads, detectSystem, parseNotes, pickAssets } from './updates.js?v=9e11fa095d'
 
 const REPO = 'abhibizz158/dota-improviser'
 const EMAIL = 'abhishekbizz.156@gmail.com'
