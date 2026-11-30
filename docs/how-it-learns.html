@@ -27,8 +27,8 @@
   <link rel="alternate" type="application/atom+xml" title="Dota Improviser releases" href="https://github.com/abhibizz158/dota-improviser/releases.atom">
   <link rel="preload" href="fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css?v=8de1a0d3e1">
-  <script type="module" src="site.js?v=8de1a0d3e1"></script>
+  <link rel="stylesheet" href="site.css?v=72658f2fbd">
+  <script type="module" src="site.js?v=72658f2fbd"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Dota Improviser learn from my games?","acceptedAnswer":{"@type":"Answer","text":"Yes. It builds a profile from your own matches and uses it for draft suggestions, item suggestions, tips and ward spots."}},{"@type":"Question","name":"Is my learning shared with other players?","acceptedAnswer":{"@type":"Answer","text":"No. It stays on your computer and is never mixed with anyone else’s."}},{"@type":"Question","name":"Is it a large AI model?","acceptedAnswer":{"@type":"Answer","text":"No. The learning is simple statistics that run on your computer. The optional AI assistant is separate and uses your own Puter account."}},{"@type":"Question","name":"Why is nothing being learned?","acceptedAnswer":{"@type":"Answer","text":"There are no matches to learn from yet. Check both public data settings, or turn on local saving, then refresh your history."}},{"@type":"Question","name":"Does it learn about Dota patches?","acceptedAnswer":{"@type":"Answer","text":"It refreshes hero and item data after a patch and gives older matches less weight."}},{"@type":"Question","name":"Can I erase it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Clear local data in the app’s settings removes your account, saved matches and preferences."}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dotaimproviser.pages.dev/"},{"@type":"ListItem","position":2,"name":"Self-learning Dota 2 coach","item":"https://dotaimproviser.pages.dev/how-it-learns"}]}</script>
 </head>
@@ -50,6 +50,8 @@
     <article class="card"><h3>Lineups like this</h3><p>Once 3 of your past games had similar enemies, it shows how you did against them.</p></article>
     <article class="card"><h3>Your lane habits</h3><p>Lose the lane early in half your recent reviewed games on a hero (3 or more), and its lane tips start there. Late first items work the same way.</p></article>
     <article class="card"><h3>Your wards</h3><p>From saved replays: where your wards lasted, where they were found and where enemies place theirs.</p></article>
+    <article class="card"><h3>How you die</h3><p>After 3 games and 10 deaths it points out what repeats: the same half of the map, or an escape item left unused.</p></article>
+    <article class="card"><h3>Where you lane</h3><p>Two minutes in a lane and it coaches that lane, whatever it guessed before. Your own answer always wins.</p></article>
     <article class="card"><h3>Chat phrases</h3><p>Short translations and your corrections are remembered, so repeats need no AI.</p></article>
   </div>
 </section>
