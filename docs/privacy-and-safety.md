@@ -11,6 +11,7 @@ Dota Improviser is a stats and practice companion. Its data boundaries are enfor
 - Public Valve Dota feeds for hero information, item data and patch notes.
 - Read-only local discovery of Steam `loginusers.vdf`, Dota `steam.inf`, and Dota `itembuilds/`.
 - Dota's own minimap image, read once per launch from the installed `game/dota/pak01_dir.vpk` (`resource/overviews/dota.txt` → its material → the texture) for the Strategize and Match Review maps. It is a static game asset, not live state: shown only on this computer, never saved, bundled or uploaded. A missing, locked or unsupported file falls back to the app's painted map silently.
+- Hero portraits from the same file (`panorama/images/heroes/`): Roshan's face for the timers, and the arcana and persona portraits, so Draft Vision and "Learn the top bar" can recognise a hero wearing one. Static game assets: shown or compared only on this computer, never saved, bundled or uploaded. Without them the app draws its own Roshan and matches only the standard portraits.
 - Heroes and picks the player manually selects or types.
 - Optional Puter AI context explicitly selected by the player and the question they submit.
 - OS-reported foreground Dota window bounds, used only for overlay placement. No window contents, titles, or game data are collected through this path.
