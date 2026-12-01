@@ -29,7 +29,7 @@ Built for fun by a Dota player, for Dota players. **Free and not monetized** —
 
 ## In a match
 
-<p align="center"><img src="docs/images/ingame-full.jpg" alt="Dota 2 match with the overlay: stats card, cooldowns under the hero portraits, alerts and a Roshan timer box above the shop" width="900" /><br><sub>The app's overlay drawn on a real match screen, with example numbers. Another player's name is blurred. Roshan, Aegis and buyback timers are in beta.</sub></p>
+<p align="center"><img src="docs/images/ingame-full.jpg" alt="Dota 2 match with the overlay: stats card, cooldowns under the hero portraits, alerts and a Roshan timer box above the shop" width="900" /><br><sub>The app's overlay drawn on a real match screen, with example numbers. Its cards take the colours of the hero you play. Another player's name is blurred. Roshan, Aegis and buyback timers are in beta.</sub></p>
 
 | After a death | Chat translation | Match end |
 | :---: | :---: | :---: |
