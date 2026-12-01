@@ -10,7 +10,7 @@
 - Price: free, no ads, personal use only
 - Does not need Overwolf; never reads game memory or sends input to Dota
 - Self-learning: adapts draft, item, lane and ward advice to your own matches, on your computer
-- Latest version: 3.8.0 (2026-11-30)
+- Latest version: 3.8.2 (2026-12-01)
 
 ## Pages
 - [About Dota Improviser: official site and facts](https://dotaimproviser.pages.dev/about): Official facts about Dota Improviser, the free fan-made Dota 2 companion app: what it does, platforms, price, safety, maker and official download links.
